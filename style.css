@@ -1,0 +1,16 @@
+body {
+    background-color: gray;
+}
+
+button {
+    display: flex;
+    align-items: center;
+    padding: 15px 30px;
+    font-size: 15px;
+    color: rgb(65, 54, 41);
+    gap: 10px;
+    border: none;
+    border-radius: 50px;
+    background: goldenrod;
+    cursor: pointer;
+}
